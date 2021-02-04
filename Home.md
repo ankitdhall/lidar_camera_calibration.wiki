@@ -1,4 +1,4 @@
-# LiDAR-Camera Calibration using 3D-3D Point correspondences
+# Welcome to `lidar_camera_calibration` Wiki!
 [Ankit Dhall](https://ankitdhall.github.io/ "Ankit Dhall"), [Kunal Chelani](http://www.chalmers.se/en/Staff/Pages/chelani.aspx "Kunal Chelani"), Vishnu Radhakrishnan, KM Krishna
 
 <p align="left">
@@ -10,8 +10,6 @@
 
 ---
 
-## ROS package to calibrate a camera and a LiDAR.
-
 ![alt text](https://github.com/ankitdhall/lidar_camera_calibration/blob/master/images/pcl.png "Pointcloud of the setup")
 
 ## Setup and Installation
@@ -22,10 +20,13 @@
 
 Please note that `aruco_mapping` in the `dependencies` folder is a slightly modified version of the original [aruco_mapping](https://github.com/SmartRoboticSystems/aruco_mapping), so make sure to use the one provided here. The aruco packages have to be installed before the main calibration package can be installed. Installing them together, in one run, can result in build errors. Hence the two separate `catkin_make` commands.
 
-Camera parameters will also be required by the package, so it is advised that you calibrate the camera beforehand.
-For more details please refer to our [paper](http://arxiv.org/abs/1705.09785).
+Camera parameters will also be required by the package, so it is advised that you calibrate the camera beforehand.  
+
+
+---
 
 ### Citing `lidar_camera_calibration`
+For more details please refer to our [paper](http://arxiv.org/abs/1705.09785).  
 Please cite our work if `lidar_camera_calibration` and our approach helps your research.  
 
 ```
