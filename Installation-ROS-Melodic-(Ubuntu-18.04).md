@@ -12,8 +12,9 @@ sudo rosdep init
 rosdep update --include-eol-distros  # Support EOL distros.
 ```
 
-After cloning the `lidar_camera_calibration` repo on your disk to `$PATH_TO_CLONE_LOCATION` follow these steps:
+To clone `lidar_camera_calibration` and install follow these steps:
 ```bash
+# go to your catkin workspace src
 cd ~/catkin_ws/src
 git clone https://github.com/ankitdhall/lidar_camera_calibration.git
 
