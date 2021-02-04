@@ -14,8 +14,11 @@
 
 ![alt text](https://github.com/ankitdhall/lidar_camera_calibration/blob/master/images/pcl.png "Pointcloud of the setup")
 
-### Setup and Installation
-
+## Setup and Installation
+**Installation Guide**
+* [ROS Noetic (Ubuntu-20.04)](https://github.com/ankitdhall/lidar_camera_calibration/wiki/Installation-ROS-Noetic-(Ubuntu-20.04))
+* [ROS Melodic (Ubuntu-18.04)](https://github.com/ankitdhall/lidar_camera_calibration/wiki/Installation-ROS-Melodic-(Ubuntu-18.04))
+* [ROS Kinetic (Ubuntu-16.04)](https://github.com/ankitdhall/lidar_camera_calibration/wiki/Installation-ROS-Kinetic-(Ubuntu-16.04))
 
 Please note that `aruco_mapping` in the `dependencies` folder is a slightly modified version of the original [aruco_mapping](https://github.com/SmartRoboticSystems/aruco_mapping), so make sure to use the one provided here. The aruco packages have to be installed before the main calibration package can be installed. Installing them together, in one run, can result in build errors. Hence the two separate `catkin_make` commands.
 
